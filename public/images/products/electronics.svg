@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">Illustration of a warm desk lamp</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e7e9f4"/><stop offset="1" stop-color="#c8d0e7"/></linearGradient>
+    <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#f7cc80"/><stop offset="1" stop-color="#db8e50"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffedbd" stop-opacity=".85"/><stop offset="1" stop-color="#ffedbd" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <rect width="640" height="480" rx="32" fill="url(#bg)"/>
+  <circle cx="324" cy="270" r="188" fill="url(#glow)"/>
+  <path d="M74 369c111-36 382-36 492 0v111H74z" fill="#7e88a8" opacity=".2"/>
+  <ellipse cx="324" cy="375" rx="130" ry="21" fill="#353c56" opacity=".2" filter="url(#shadow)"/>
+  <path d="M256 356h137" stroke="#38415c" stroke-width="18" stroke-linecap="round"/>
+  <path d="M325 347l23-127 74-56" fill="none" stroke="#46516f" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="346" cy="220" r="16" fill="#64708e"/>
+  <path d="M369 94c0-12 10-22 22-22h56c12 0 22 10 22 22l42 90H326z" fill="url(#shade)"/>
+  <ellipse cx="418" cy="184" rx="92" ry="17" fill="#c77c42"/>
+  <path d="M347 184h143l-18 48c-35 22-73 22-108 0z" fill="#ffe5aa" opacity=".78"/>
+  <path d="M418 230v35" stroke="#6b7287" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="418" cy="270" r="7" fill="#6b7287"/>
+  <path d="M137 143c15-28 35-45 62-50M493 311c20 7 38 5 56-5" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+</svg>

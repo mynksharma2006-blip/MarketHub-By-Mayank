@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title">
+  <title id="title">Illustration of an insulated outdoor water bottle</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#d9edf0"/><stop offset="1" stop-color="#b6d5dc"/></linearGradient>
+    <linearGradient id="bottle" x2="1" y2="1"><stop stop-color="#88c6bd"/><stop offset=".55" stop-color="#448d88"/><stop offset="1" stop-color="#28666b"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <rect width="640" height="480" rx="32" fill="url(#bg)"/>
+  <circle cx="510" cy="105" r="86" fill="#fff7db" opacity=".58"/>
+  <path d="M0 315c108-54 180-15 272-35s206-78 368-10v210H0z" fill="#82aaa0" opacity=".32"/>
+  <path d="M0 371c153-42 261-9 378-24s184-46 262-28v161H0z" fill="#6d988a" opacity=".27"/>
+  <ellipse cx="320" cy="380" rx="91" ry="19" fill="#315e61" opacity=".22" filter="url(#shadow)"/>
+  <path d="M278 105c0-15 12-27 27-27h30c15 0 27 12 27 27v25h-84z" fill="#315f64"/>
+  <path d="M266 128h108v27c20 20 31 47 31 77v117c0 26-21 47-47 47h-76c-26 0-47-21-47-47V232c0-30 11-57 31-77z" fill="url(#bottle)"/>
+  <path d="M245 243c0-17 14-31 31-31h88c17 0 31 14 31 31v91c0 16-13 29-29 29h-92c-16 0-29-13-29-29z" fill="#3b7776" opacity=".45"/>
+  <path d="M280 179c-12 28-15 61-12 94" fill="none" stroke="#d4f1dc" stroke-width="12" stroke-linecap="round" opacity=".65"/>
+  <path d="M292 285c17 13 39 13 56 0" fill="none" stroke="#b4ddd0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M477 290c17-30 38-42 65-37-10 29-31 43-65 37zM472 299c-27-15-51-14-75 3 26 18 51 18 75-3z" fill="#628b68"/>
+  <path d="M474 294v43" stroke="#587862" stroke-width="4" stroke-linecap="round"/>
+  <path d="M130 156c16-29 38-48 66-55" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".56"/>
+</svg>

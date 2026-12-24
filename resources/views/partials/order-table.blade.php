@@ -1,0 +1,3 @@
+<div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>Order</th><th>Customer</th><th>Date</th><th>Total</th><th>Status</th></tr></thead><tbody>
+@forelse($orders as $order)<tr><td><a href="{{ route('orders.show', $order) }}">{{ $order->order_number }}</a></td><td>{{ $order->user->name }}</td><td>{{ $order->created_at->format('M j, Y') }}</td><td>${{ number_format($order->total, 2) }}</td><td><span class="badge text-bg-light">{{ ucfirst($order->status) }}</span></td></tr>@empty<tr><td colspan="5" class="text-muted text-center py-4">No orders yet.</td></tr>@endforelse
+</tbody></table></div>
